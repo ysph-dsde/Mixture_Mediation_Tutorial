@@ -1,6 +1,8 @@
 # A Tutorial on Conducting Mediation Analysis with Exposure Mixtures
 This repository provides code and functions for conducting mediation analysis in the context of exposure mixtures, focusing on both simulated data and real-world applications from the PROTECT cohort study. The methods implemented include single exposure mediation analysis (SE-MA), principal component-based mediation analysis (PC-MA), environmental risk score-based mediation analysis (ERS-MA), and Bayesian kernel machine regression causal mediation analysis (BKMR-CMA).
 
+The corresponding publication is available [here](https://doi.org/10.1186/s12874-026-02809-0). For a quick illustration of the SE-MA, PC-MA, ERS-MA, and BKMR-CMA methods applied to an example dataset, see [Example.md](Example.md).
+
 ## Overview
 
 In environmental health research, individuals are often exposed to complex mixtures of chemicals rather than isolated exposures. This project illustrates practical strategies for mediation analysis under such settings, addressing challenges such as multicollinearity, sparsity, and nonlinearity among exposures.
@@ -49,6 +51,8 @@ After downloading, place the data files in the appropriate directories as indica
 - **PCA_Protect.R**: PC-MA on PROTECT dataset
 - **PCA_sim.R**: PC-MA on simulated dataset
 - **Simulation_Data_Generation.R**: Script for generating simulated datasets
+- **Example.md**: Applies SE-MA, PC-MA, ERS-MA, and BKMR-CMA to an example dataset
+- **Example_files**: Output figure from Example.md
 - **LICENSE**: License information
 - **README.md**: Project documentation (this file)
 
